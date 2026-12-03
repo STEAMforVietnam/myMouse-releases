@@ -2,7 +2,7 @@
 
 A lightweight, native macOS menu-bar utility that helps you instantly **locate** and **center** your mouse cursor across large, ultrawide, and multi-monitor displays.
 
-> This repository hosts official signed and notarized releases of **myMouse** and serves as its public issue tracker and update feed.
+> This repository hosts official signed and notarized binary releases of **myMouse** and serves as its public issue tracker and update feed. GitHub's auto-generated *Source code* links on each release contain only this README — download `myMouse-vX.Y.Z-macos.dmg` to install.
 
 ## Download & Install
 
